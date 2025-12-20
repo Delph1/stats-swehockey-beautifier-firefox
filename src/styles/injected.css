@@ -1,0 +1,293 @@
+/* Base injected styles for stats.swehockey.se beautification */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto',
+    'Helvetica Neue', Arial, sans-serif;
+  font-size: 14px;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Markup improvements */
+main {
+  margin: 0 auto;
+}
+
+/* Improve table readability */
+table {
+  width: 100%;
+  border-spacing: 0;
+  font-size: 13px;
+}
+
+/* Remove excessive padding/margins */
+body > div:first-child {
+  padding: 16px;
+}
+
+/* Navigation improvements */
+nav {
+  background-color: var(--sweh-bg-secondary);
+  padding: 8px 16px;
+  margin-bottom: 16px;
+  border-radius: 4px;
+}
+
+nav a,
+nav button {
+  margin-right: 8px;
+  margin-bottom: 4px;
+  display: inline-block;
+}
+
+/* Favorites panel */
+.sweh-favorites-panel {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background-color: var(--sweh-bg-secondary);
+  border-bottom: 2px solid var(--sweh-accent-primary);
+  padding: 12px 16px;
+  margin-bottom: 16px;
+  border-radius: 4px;
+  box-shadow: 0 2px 4px var(--sweh-shadow-sm);
+}
+
+.sweh-favorites-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.sweh-favorites-title {
+  font-weight: 600;
+  color: var(--sweh-text-primary);
+  font-size: 14px;
+}
+
+.sweh-favorites-toggle {
+  background: none;
+  border: none;
+  color: var(--sweh-accent-primary);
+  font-size: 18px;
+  cursor: pointer;
+  padding: 4px 8px;
+  transition: color 0.2s;
+}
+
+.sweh-favorites-toggle:hover {
+  color: var(--sweh-accent-secondary);
+}
+
+.sweh-favorites-list {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  transition: max-height 0.3s ease;
+}
+
+.sweh-favorites-list.hidden {
+  display: none;
+}
+
+.sweh-favorites-empty {
+  font-size: 13px;
+  color: var(--sweh-text-secondary);
+  margin: 0;
+  padding: 8px 0;
+}
+
+.sweh-favorite-link {
+  display: inline-block;
+  padding: 6px 12px;
+  background-color: var(--sweh-accent-primary);
+  color: white;
+  border-radius: 4px;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 13px;
+  transition: background-color 0.2s;
+}
+
+.sweh-favorite-link:hover {
+  background-color: var(--sweh-accent-secondary);
+}
+
+/* Make navigation more compact on mobile */
+@media (max-width: 768px) {
+  nav {
+    padding: 8px;
+  }
+
+  nav a,
+  nav button {
+    padding: 6px 12px;
+    font-size: 12px;
+  }
+
+  th,
+  td {
+    padding: 8px;
+    font-size: 12px;
+  }
+}
+
+/* Typography improvements */
+body {
+  letter-spacing: 0.3px;
+}
+
+h1 {
+  font-size: 28px;
+  margin: 20px 0 10px 0;
+}
+
+h2 {
+  font-size: 22px;
+  margin: 16px 0 8px 0;
+}
+
+h3 {
+  font-size: 18px;
+  margin: 12px 0 6px 0;
+}
+
+/* Better spacing for lists */
+li {
+  margin-bottom: 8px;
+}
+
+/* Code blocks */
+code,
+pre {
+  background-color: var(--sweh-bg-secondary);
+  border-radius: 4px;
+  padding: 2px 6px;
+  font-family: 'Courier New', monospace;
+  font-size: 12px;
+}
+
+pre {
+  padding: 12px;
+  overflow-x: auto;
+}
+
+/* Improve focus states for accessibility */
+:focus {
+  outline: 2px solid var(--sweh-accent-primary);
+  outline-offset: 2px;
+}
+
+/* Remove default button styling */
+button {
+  font-family: inherit;
+  font-size: inherit;
+}
+
+/* Placeholder styling */
+::placeholder {
+  color: var(--sweh-text-tertiary);
+  opacity: 0.8;
+}
+
+/* Selection styling */
+::selection {
+  background-color: var(--sweh-accent-primary);
+  color: white;
+}
+
+/* Spinner/loading state */
+.sweh-loading {
+  display: inline-block;
+  width: 20px;
+  height: 20px;
+  border: 3px solid var(--sweh-border);
+  border-top-color: var(--sweh-accent-primary);
+  border-radius: 50%;
+  animation: sweh-spin 0.8s linear infinite;
+}
+
+@keyframes sweh-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Badge styling */
+.sweh-badge {
+  display: inline-block;
+  padding: 4px 8px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: 600;
+  background-color: var(--sweh-accent-primary);
+  color: white;
+}
+
+.sweh-badge-success {
+  background-color: var(--sweh-success);
+}
+
+.sweh-badge-danger {
+  background-color: var(--sweh-danger);
+}
+
+.sweh-badge-warning {
+  background-color: var(--sweh-warning);
+  color: var(--sweh-text-primary);
+}
+
+/* Tooltip styling */
+.sweh-tooltip {
+  position: relative;
+  display: inline-block;
+}
+
+.sweh-tooltip::after {
+  content: attr(data-tooltip);
+  position: absolute;
+  bottom: 125%;
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: var(--sweh-text-primary);
+  color: var(--sweh-bg-primary);
+  padding: 6px 10px;
+  border-radius: 4px;
+  font-size: 12px;
+  white-space: nowrap;
+  z-index: 1000;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.2s ease;
+}
+
+.sweh-tooltip:hover::after {
+  opacity: 1;
+}
+
+/* Favorite badge styling */
+.sweh-favorite-badge {
+  display: inline-block;
+  width: 20px;
+  height: 20px;
+  cursor: pointer;
+  font-size: 18px;
+  vertical-align: text-bottom;
+  transition: transform 0.2s ease;
+  margin: 0 2px;
+}
+
+.sweh-favorite-badge:hover {
+  transform: scale(1.3);
+}
+
+.sweh-favorite-badge.active {
+  color: #ffc107;
+  text-shadow: 0 0 3px rgba(255, 193, 7, 0.8);
+}

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Stats SweHockey Beautifier</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <div class="popup-container">
+      <!-- Header -->
+      <div class="popup-header">
+        <h1>Stats.SweHockey Beautifier</h1>
+        <p class="subtitle">Favoritligor</p>
+      </div>
+
+      <!-- Theme Toggle -->
+      <div class="theme-toggle">
+        <button id="theme-toggle-btn" class="theme-btn">
+          <span class="theme-icon">☀️</span>
+          <span class="theme-text">Light Mode</span>
+        </button>
+      </div>
+
+      <!-- Favorites List -->
+      <div class="favorites-container">
+        <div id="favorites-list" class="favorites-list"></div>
+      </div>
+
+      <!-- Quick Actions -->
+      <div class="quick-actions">
+        <button id="manage-leagues-btn" class="manage-btn">
+          + Hantera Favoritligor
+        </button>
+      </div>
+
+      <!-- League Selection Modal -->
+      <div id="leagues-modal" class="modal hidden">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h2>Välj Favorit-serier</h2>
+            <button class="modal-close">&times;</button>
+          </div>
+
+          <div class="modal-search">
+            <input
+              type="text"
+              id="league-search"
+              placeholder="Sök serier..."
+              class="search-input"
+            />
+          </div>
+
+          <div class="league-list" id="league-list"></div>
+
+          <div class="modal-footer">
+            <button id="modal-done-btn" class="modal-done-btn">Done</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Footer -->
+      <div class="popup-footer">
+        <small>Stats SweHockey Beautifier v1.0</small>
+      </div>
+    </div>
+
+    <script src="popup.js"></script>
+  </body>
+</html>

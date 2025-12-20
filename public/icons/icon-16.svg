@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16">
+  <rect width="16" height="16" fill="#0066cc"/>
+  <!-- Grid axes -->
+  <line x1="3" y1="3" x2="3" y2="13" stroke="white" stroke-width="0.8" stroke-linecap="round"/>
+  <line x1="2" y1="12" x2="13" y2="12" stroke="white" stroke-width="0.8" stroke-linecap="round"/>
+  <!-- Hockey stick line: dips down then sharp up -->
+  <polyline points="5,4 8,10 10,10" stroke="black" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="12" cy="10" r="0.6" fill="black"/>
+</svg>

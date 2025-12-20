@@ -1,0 +1,726 @@
+/* Dark theme overrides */
+body.sweh-dark-mode {
+  --sweh-bg-primary: #1e1e1e;
+  --sweh-bg-secondary: #2d2d2d;
+  --sweh-bg-tertiary: #3a3a3a;
+  --sweh-text-primary: #e8e8e8;
+  --sweh-text-secondary: #b0b0b0;
+  --sweh-text-tertiary: #888888;
+  --sweh-accent-primary: #4da6ff;
+  --sweh-accent-secondary: #66b3ff;
+  --sweh-border: #404040;
+  --sweh-border-light: #2d2d2d;
+  --sweh-shadow: rgba(0, 0, 0, 0.3);
+  --sweh-shadow-sm: rgba(0, 0, 0, 0.2);
+  --sweh-success: #4caf50;
+  --sweh-warning: #ffc107;
+  --sweh-danger: #f44336;
+  --sweh-info: #00bcd4;
+  background-color: var(--sweh-bg-primary);
+  color: var(--sweh-text-primary);
+}
+
+/* Text styling - headings and fonts */
+body.sweh-dark-mode h1,
+body.sweh-dark-mode h2,
+body.sweh-dark-mode h3,
+body.sweh-dark-mode h4,
+body.sweh-dark-mode h5,
+body.sweh-dark-mode h6,
+body.sweh-dark-mode .h1,
+body.sweh-dark-mode .h2,
+body.sweh-dark-mode .h3,
+body.sweh-dark-mode .h4,
+body.sweh-dark-mode .h5,
+body.sweh-dark-mode .h6 {
+  color: var(--sweh-text-primary) !important;
+}
+
+body.sweh-dark-mode .font-weight-bold,
+body.sweh-dark-mode strong,
+body.sweh-dark-mode b {
+  color: var(--sweh-text-primary) !important;
+}
+
+/* Generic divs and text containers */
+body.sweh-dark-mode div {
+  color: var(--sweh-text-primary) !important;
+}
+
+body.sweh-dark-mode p {
+  color: var(--sweh-text-primary) !important;
+}
+
+/* Container and wrapper */
+body.sweh-dark-mode #wrapper,
+body.sweh-dark-mode .container,
+body.sweh-dark-mode .container-fluid,
+body.sweh-dark-mode #content {
+  background-color: var(--sweh-bg-primary);
+  color: var(--sweh-text-primary);
+}
+
+/* Navigation */
+body.sweh-dark-mode nav.navbar,
+body.sweh-dark-mode .navbar-bg {
+  background-color: var(--sweh-bg-secondary) !important;
+  color: var(--sweh-text-primary);
+  border-bottom: 1px solid var(--sweh-border);
+}
+
+body.sweh-dark-mode nav a,
+body.sweh-dark-mode .navbar a {
+  color: var(--sweh-text-primary) !important;
+}
+
+body.sweh-dark-mode nav a:hover,
+body.sweh-dark-mode .navbar a:hover {
+  color: var(--sweh-accent-primary) !important;
+}
+
+body.sweh-dark-mode .nav-link {
+  color: var(--sweh-text-primary) !important;
+}
+
+body.sweh-dark-mode .nav-link:hover {
+  color: var(--sweh-accent-primary) !important;
+}
+
+body.sweh-dark-mode .list-group {
+  background-color: var(--sweh-bg-primary);
+}
+
+body.sweh-dark-mode .list-group-item {
+  background-color: var(--sweh-bg-secondary);
+  border-color: var(--sweh-border);
+  color: var(--sweh-text-primary);
+}
+
+body.sweh-dark-mode .list-group-item:hover {
+  background-color: var(--sweh-bg-tertiary);
+}
+
+/* Menu styles */
+body.sweh-dark-mode #menu {
+  background-color: var(--sweh-bg-secondary) !important;
+  color: var(--sweh-text-primary) !important;
+}
+
+body.sweh-dark-mode #menuUl,
+body.sweh-dark-mode .open {
+  background-color: var(--sweh-bg-secondary) !important;
+  color: var(--sweh-text-primary) !important;
+}
+
+body.sweh-dark-mode .openItem,
+body.sweh-dark-mode .closedItem {
+  background-color: var(--sweh-bg-secondary) !important;
+  border-color: transparent !important;
+  color: var(--sweh-text-primary) !important;
+}
+
+body.sweh-dark-mode #menu a,
+body.sweh-dark-mode #menuUl a,
+body.sweh-dark-mode .openItem a,
+body.sweh-dark-mode .closedItem a {
+  color: var(--sweh-text-primary) !important;
+  text-decoration: none;
+}
+
+/* Quick Navigation */
+body.sweh-dark-mode #quickNavigation {
+  background-color: var(--sweh-bg-secondary) !important;
+  color: var(--sweh-text-primary) !important;
+}
+
+body.sweh-dark-mode #quicknav {
+  background-color: var(--sweh-bg-secondary) !important;
+  color: var(--sweh-text-primary) !important;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+body.sweh-dark-mode #quicknav li {
+  margin: 0;
+  background-color: var(--sweh-bg-secondary) !important;
+}
+
+body.sweh-dark-mode #quicknav a {
+  color: var(--sweh-text-primary) !important;
+  text-decoration: none;
+  background-color: var(--sweh-bg-secondary) !important;
+}
+
+body.sweh-dark-mode #quicknav a.selected {
+  background-color: var(--sweh-accent-primary) !important;
+  color: white !important;
+}
+
+/* Tables in dark mode */
+body.sweh-dark-mode table {
+  background-color: var(--sweh-bg-primary) !important;
+  color: var(--sweh-text-primary) !important;
+}
+
+body.sweh-dark-mode thead,
+body.sweh-dark-mode .thead-dark {
+  background-color: var(--sweh-bg-secondary) !important;
+  border-bottom: 2px solid var(--sweh-border) !important;
+}
+
+body.sweh-dark-mode th {
+  color: var(--sweh-text-primary) !important;
+  background-color: var(--sweh-bg-secondary) !important;
+  border-color: var(--sweh-border) !important;
+}
+
+body.sweh-dark-mode th:hover {
+  background-color: var(--sweh-bg-tertiary) !important;
+}
+
+body.sweh-dark-mode tbody {
+  background-color: var(--sweh-bg-primary) !important;
+}
+
+body.sweh-dark-mode tbody tr {
+  border-bottom-color: var(--sweh-border-light) !important;
+  background-color: var(--sweh-bg-primary) !important;
+}
+
+body.sweh-dark-mode tbody tr:hover {
+  background-color: var(--sweh-bg-secondary) !important;
+}
+
+body.sweh-dark-mode tbody tr:nth-child(even) {
+  background-color: var(--sweh-bg-secondary) !important;
+}
+
+body.sweh-dark-mode tbody tr:nth-child(even):hover {
+  background-color: var(--sweh-bg-tertiary) !important;
+}
+
+body.sweh-dark-mode td {
+  color: var(--sweh-text-primary) !important;
+  border-color: var(--sweh-border-light) !important;
+  background-color: inherit !important;
+}
+
+/* Table specific classes from swehockey */
+body.sweh-dark-mode .tdOdd {
+  background-color: var(--sweh-bg-secondary) !important;
+  color: var(--sweh-text-primary) !important;
+}
+
+body.sweh-dark-mode .tdNormal {
+  background-color: var(--sweh-bg-primary) !important;
+  color: var(--sweh-text-primary) !important;
+}
+
+body.sweh-dark-mode .tdHeader {
+  background-color: var(--sweh-bg-secondary) !important;
+  color: var(--sweh-text-primary) !important;
+}
+
+body.sweh-dark-mode .tdSubTitle {
+  background-color: var(--sweh-bg-secondary) !important;
+  color: var(--sweh-text-primary) !important;
+}
+
+body.sweh-dark-mode .tdTitle {
+  background-color: var(--sweh-bg-secondary) !important;
+  color: var(--sweh-text-primary) !important;
+}
+
+body.sweh-dark-mode .tblBorderNoPad,
+body.sweh-dark-mode .tblContent {
+  background-color: var(--sweh-bg-primary) !important;
+}
+
+body.sweh-dark-mode tbody tr:nth-child(even) {
+  background-color: var(--sweh-bg-secondary);
+}
+
+body.sweh-dark-mode tbody tr:nth-child(even):hover {
+  background-color: var(--sweh-bg-tertiary);
+}
+
+body.sweh-dark-mode td {
+  color: var(--sweh-text-primary);
+  border-color: var(--sweh-border-light);
+}
+
+body.sweh-dark-mode .list-group-item {
+  background-color: var(--sweh-bg-secondary);
+  border-color: var(--sweh-border);
+  color: var(--sweh-text-primary);
+}
+
+body.sweh-dark-mode .list-group-item:hover {
+  background-color: var(--sweh-bg-tertiary);
+}
+
+/* Menu items - openItem and closedItem */
+body.sweh-dark-mode .openItem,
+body.sweh-dark-mode .closedItem {
+  background-color: var(--sweh-bg-secondary) !important;
+  border-color: var(--sweh-border) !important;
+  color: var(--sweh-text-primary) !important;
+}
+
+body.sweh-dark-mode .openItem a,
+body.sweh-dark-mode .closedItem a {
+  color: var(--sweh-text-primary) !important;
+}
+
+body.sweh-dark-mode .openItem a:hover,
+body.sweh-dark-mode .closedItem a:hover {
+  color: var(--sweh-accent-primary) !important;
+}
+
+body.sweh-dark-mode .openItem:hover,
+body.sweh-dark-mode .closedItem:hover {
+  background-color: var(--sweh-bg-tertiary) !important;
+}
+
+/* Table specific classes from swehockey */
+body.sweh-dark-mode .tdOdd {
+  background-color: var(--sweh-bg-secondary) !important;
+  color: var(--sweh-text-primary) !important;
+  border-color: var(--sweh-border-light) !important;
+}
+
+body.sweh-dark-mode .tdNormal {
+  background-color: var(--sweh-bg-primary) !important;
+  color: var(--sweh-text-primary) !important;
+  border-color: var(--sweh-border-light) !important;
+}
+
+/* Separator rows with HR elements - no background */
+body.sweh-dark-mode tr:has(> td > hr) {
+  background-color: transparent !important;
+}
+
+body.sweh-dark-mode tr:has(> td > hr) .tdNormal,
+body.sweh-dark-mode tr:has(> td > hr) .tdOdd {
+  background-color: transparent !important;
+}
+
+/* Empty spacer rows - no background */
+body.sweh-dark-mode tr:has(> td:only-child:empty),
+body.sweh-dark-mode tr:has(> td[colspan] > *:not(*)) {
+  background-color: transparent !important;
+}
+
+body.sweh-dark-mode tr:has(> td:only-child:empty) .tdNormal,
+body.sweh-dark-mode tr:has(> td:only-child:empty) .tdOdd,
+body.sweh-dark-mode tr:has(> td[colspan] > *:not(*)) .tdNormal,
+body.sweh-dark-mode tr:has(> td[colspan] > *:not(*)) .tdOdd {
+  background-color: transparent !important;
+}
+
+body.sweh-dark-mode .tdHeader {
+  background-color: var(--sweh-bg-secondary) !important;
+  color: var(--sweh-text-primary) !important;
+  border-color: var(--sweh-border) !important;
+}
+
+body.sweh-dark-mode .tdHeader:hover {
+  background-color: var(--sweh-bg-tertiary) !important;
+}
+
+body.sweh-dark-mode .tdSubTitle {
+  background-color: var(--sweh-bg-secondary) !important;
+  color: var(--sweh-text-primary) !important;
+  border-color: var(--sweh-border) !important;
+}
+
+body.sweh-dark-mode .tdTitle {
+  background-color: var(--sweh-bg-secondary) !important;
+  color: var(--sweh-text-primary) !important;
+  border-color: var(--sweh-border) !important;
+}
+
+body.sweh-dark-mode .tblBorderNoPad,
+body.sweh-dark-mode .tblContent {
+  background-color: var(--sweh-bg-primary) !important;
+}
+
+/* Info area in tables */
+body.sweh-dark-mode .tdInfoArea {
+  background-color: var(--sweh-bg-primary) !important;
+  color: var(--sweh-text-primary) !important;
+  border-color: var(--sweh-border) !important;
+}
+
+body.sweh-dark-mode .tdInfoArea:hover {
+  background-color: var(--sweh-bg-primary) !important;
+  color: var(--sweh-text-primary) !important;
+}
+
+/* Exclude tdLinkWrapper from dark mode styling */
+body.sweh-dark-mode .tdLinkWrapper {
+  background-color: var(--sweh-bg-primary) !important;
+  color: var(--sweh-text-primary) !important;
+  border-color: var(--sweh-border-light) !important;
+}
+
+/* Links in dark mode */
+body.sweh-dark-mode a {
+  color: var(--sweh-accent-secondary) !important;
+}
+
+body.sweh-dark-mode a:hover {
+  color: white !important;
+}
+
+/* Links in table cells */
+body.sweh-dark-mode .tdNormal a,
+body.sweh-dark-mode .tdOdd a {
+  color: var(--sweh-accent-secondary) !important;
+}
+
+/* Text formatting in dark mode */
+body.sweh-dark-mode span,
+body.sweh-dark-mode strong {
+  color: var(--sweh-text-primary) !important;
+}
+
+/* Buttons in dark mode */
+body.sweh-dark-mode button,
+body.sweh-dark-mode .btn {
+  background-color: var(--sweh-accent-primary);
+  color: white;
+  border-color: var(--sweh-accent-primary);
+}
+
+body.sweh-dark-mode button:hover,
+body.sweh-dark-mode .btn:hover {
+  background-color: var(--sweh-accent-secondary);
+  border-color: var(--sweh-accent-secondary);
+}
+
+body.sweh-dark-mode .btn-secondary {
+  background-color: var(--sweh-bg-secondary);
+  border-color: var(--sweh-border);
+  color: var(--sweh-text-primary);
+}
+
+body.sweh-dark-mode .btn-secondary:hover {
+  background-color: var(--sweh-bg-tertiary);
+}
+
+/* Headers in dark mode */
+body.sweh-dark-mode h1,
+body.sweh-dark-mode h2,
+body.sweh-dark-mode h3,
+body.sweh-dark-mode h4,
+body.sweh-dark-mode h5,
+body.sweh-dark-mode h6 {
+  color: var(--sweh-text-primary);
+}
+
+/* Input fields in dark mode */
+body.sweh-dark-mode input,
+body.sweh-dark-mode select,
+body.sweh-dark-mode textarea {
+  background-color: var(--sweh-bg-secondary);
+  color: var(--sweh-text-primary);
+  border-color: var(--sweh-border);
+}
+
+body.sweh-dark-mode input:focus,
+body.sweh-dark-mode select:focus,
+body.sweh-dark-mode textarea:focus {
+  border-color: var(--sweh-accent-primary);
+  box-shadow: 0 0 0 3px rgba(77, 166, 255, 0.1);
+  background-color: var(--sweh-bg-secondary);
+  color: var(--sweh-text-primary);
+}
+
+body.sweh-dark-mode input::placeholder {
+  color: var(--sweh-text-tertiary);
+}
+
+/* Cards in dark mode */
+body.sweh-dark-mode .sweh-card,
+body.sweh-dark-mode .card {
+  background-color: var(--sweh-bg-secondary);
+  border-color: var(--sweh-border);
+  color: var(--sweh-text-primary);
+  box-shadow: 0 2px 4px var(--sweh-shadow-sm);
+}
+
+body.sweh-dark-mode .sweh-card:hover,
+body.sweh-dark-mode .card:hover {
+  box-shadow: 0 4px 8px var(--sweh-shadow);
+}
+
+body.sweh-dark-mode .card-header {
+  background-color: var(--sweh-bg-secondary);
+  border-color: var(--sweh-border);
+  color: var(--sweh-text-primary);
+}
+
+body.sweh-dark-mode .card-body {
+  background-color: var(--sweh-bg-primary);
+  color: var(--sweh-text-primary);
+}
+
+/* Panel and well styles */
+body.sweh-dark-mode .panel,
+body.sweh-dark-mode .well {
+  background-color: var(--sweh-bg-secondary);
+  border-color: var(--sweh-border);
+  color: var(--sweh-text-primary);
+  box-shadow: 0 1px 3px var(--sweh-shadow-sm);
+}
+
+/* Dropdown menus */
+body.sweh-dark-mode .dropdown-menu {
+  background-color: var(--sweh-bg-secondary);
+  border-color: var(--sweh-border);
+}
+
+body.sweh-dark-mode .dropdown-menu a,
+body.sweh-dark-mode .dropdown-item {
+  color: var(--sweh-text-primary);
+}
+
+body.sweh-dark-mode .dropdown-menu a:hover,
+body.sweh-dark-mode .dropdown-item:hover {
+  background-color: var(--sweh-bg-tertiary);
+  color: var(--sweh-text-primary);
+}
+
+body.sweh-dark-mode .dropdown-divider {
+  border-color: var(--sweh-border);
+}
+
+/* Reset Bootstrap spacing in dropdown menus */
+.dropdown-menu .row {
+  margin-right: 0;
+  margin-left: 0;
+  padding: 0;
+}
+
+.dropdown-menu .row.p-4 {
+  padding: 0 !important;
+}
+
+.dropdown-menu .col-sm-12,
+.dropdown-menu .col-md-6,
+.dropdown-menu .col-lg-6,
+.dropdown-menu .col-6 {
+  padding-right: 0;
+  padding-left: 0;
+  margin: 0;
+}
+
+.dropdown-menu .dropdown-col {
+  padding: 12px;
+}
+
+.dropdown-menu h2,
+.dropdown-menu h3 {
+  margin-top: 0;
+  margin-bottom: 8px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.dropdown-menu ul {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 12px 0;
+}
+
+.dropdown-menu li {
+  padding: 0;
+  margin: 0;
+}
+
+.dropdown-menu a {
+  padding: 4px 0;
+  display: block;
+}
+
+.dropdown-menu a:hover {
+  background-color: transparent;
+  text-decoration: underline;
+}
+
+/* Alerts and messages */
+body.sweh-dark-mode .alert {
+  background-color: var(--sweh-bg-secondary);
+  border-color: var(--sweh-border);
+  color: var(--sweh-text-primary);
+}
+
+body.sweh-dark-mode .alert-primary {
+  background-color: rgba(77, 166, 255, 0.1);
+  border-color: var(--sweh-accent-primary);
+  color: var(--sweh-accent-secondary);
+}
+
+body.sweh-dark-mode .alert-success {
+  background-color: rgba(76, 175, 80, 0.1);
+  border-color: var(--sweh-success);
+  color: var(--sweh-success);
+}
+
+body.sweh-dark-mode .alert-danger {
+  background-color: rgba(244, 67, 54, 0.1);
+  border-color: var(--sweh-danger);
+  color: var(--sweh-danger);
+}
+
+body.sweh-dark-mode .alert-warning {
+  background-color: rgba(255, 193, 7, 0.1);
+  border-color: var(--sweh-warning);
+  color: var(--sweh-warning);
+}
+
+/* Scrollbar in dark mode */
+body.sweh-dark-mode ::-webkit-scrollbar {
+  width: 12px;
+  height: 12px;
+}
+
+body.sweh-dark-mode ::-webkit-scrollbar-track {
+  background: var(--sweh-bg-secondary);
+}
+
+body.sweh-dark-mode ::-webkit-scrollbar-thumb {
+  background: var(--sweh-text-tertiary);
+  border-radius: 6px;
+}
+
+body.sweh-dark-mode ::-webkit-scrollbar-thumb:hover {
+  background: var(--sweh-text-secondary);
+}
+
+/* Badges */
+body.sweh-dark-mode .badge {
+  background-color: var(--sweh-accent-primary);
+  color: white;
+}
+
+body.sweh-dark-mode .badge-secondary {
+  background-color: var(--sweh-bg-secondary);
+  color: var(--sweh-text-primary);
+  border: 1px solid var(--sweh-border);
+}
+
+/* Dividers and separators */
+body.sweh-dark-mode hr {
+  border-color: var(--sweh-border);
+}
+
+/* Code blocks */
+body.sweh-dark-mode code,
+body.sweh-dark-mode pre {
+  background-color: var(--sweh-bg-secondary);
+  color: var(--sweh-text-primary);
+  border-color: var(--sweh-border);
+}
+
+/* Footer */
+body.sweh-dark-mode footer,
+body.sweh-dark-mode .footer {
+  background-color: var(--sweh-bg-secondary);
+  color: var(--sweh-text-primary);
+  border-top: 1px solid var(--sweh-border);
+}
+
+/* Modals and dialogs */
+body.sweh-dark-mode .modal,
+body.sweh-dark-mode dialog {
+  background-color: var(--sweh-bg-primary);
+}
+
+body.sweh-dark-mode .modal-content {
+  background-color: var(--sweh-bg-primary);
+  border-color: var(--sweh-border);
+  color: var(--sweh-text-primary);
+}
+
+body.sweh-dark-mode .modal-header {
+  background-color: var(--sweh-bg-secondary);
+  border-color: var(--sweh-border);
+}
+
+body.sweh-dark-mode .modal-title {
+  color: var(--sweh-text-primary);
+}
+
+body.sweh-dark-mode .modal-footer {
+  background-color: var(--sweh-bg-secondary);
+  border-color: var(--sweh-border);
+}
+
+/* Tabs and navigation pills */
+body.sweh-dark-mode .nav-tabs {
+  border-color: var(--sweh-border);
+}
+
+body.sweh-dark-mode .nav-tabs .nav-link {
+  color: var(--sweh-text-secondary);
+  border-color: transparent;
+}
+
+body.sweh-dark-mode .nav-tabs .nav-link:hover {
+  border-color: var(--sweh-border);
+  color: var(--sweh-text-primary);
+}
+
+body.sweh-dark-mode .nav-tabs .nav-link.active {
+  background-color: var(--sweh-bg-primary);
+  border-color: var(--sweh-border);
+  color: var(--sweh-text-primary);
+}
+
+/* Form controls with bg-white override */
+body.sweh-dark-mode .bg-white {
+  background-color: var(--sweh-bg-primary) !important;
+  color: var(--sweh-text-primary);
+}
+
+/* Date links and tooltips */
+body.sweh-dark-mode .dateLink,
+body.sweh-dark-mode .lnkTooltip {
+  color: var(--sweh-text-primary) !important;
+  background-color: transparent !important;
+}
+
+/* Links - ensure they're not getting dark background */
+body.sweh-dark-mode a {
+  color: var(--sweh-accent-secondary) !important;
+  background-color: transparent !important;
+  text-decoration: none;
+}
+
+body.sweh-dark-mode a:hover {
+  color: var(--sweh-accent-primary) !important;
+  text-decoration: underline;
+}
+
+/* Spans and inline elements - transparent background */
+body.sweh-dark-mode span {
+  background-color: transparent !important;
+  color: var(--sweh-text-primary) !important;
+}
+
+/* Additional dark mode tweaks */
+body.sweh-dark-mode {
+  background-color: var(--sweh-bg-primary);
+  color: var(--sweh-text-primary);
+}
+
+/* Reduce eye strain with slightly rounded borders */
+body.sweh-dark-mode .sweh-card,
+body.sweh-dark-mode button,
+body.sweh-dark-mode input,
+body.sweh-dark-mode select {
+  border-radius: 6px;
+}
