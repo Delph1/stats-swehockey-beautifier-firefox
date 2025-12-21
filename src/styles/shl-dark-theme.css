@@ -1,0 +1,147 @@
+/* Dark theme for shl.se - minimal dark mode styling */
+
+body.sweh-dark-mode {
+  --sweh-bg-primary: #252525;
+  --sweh-bg-secondary: #323232;
+  --sweh-bg-tertiary: #404040;
+  --sweh-text-primary: #e8e8e8;
+  --sweh-text-secondary: #b0b0b0;
+  --sweh-text-tertiary: #888888;
+  --sweh-accent-primary: #4da6ff;
+  --sweh-accent-secondary: #66b3ff;
+  --sweh-border: #3d3d3d;
+  --sweh-border-light: #2d2d2d;
+  --sweh-shadow: rgba(0, 0, 0, 0.3);
+  --sweh-shadow-sm: rgba(0, 0, 0, 0.2);
+  --sweh-success: #4caf50;
+  --sweh-warning: #ffc107;
+  --sweh-danger: #f44336;
+  --sweh-info: #00bcd4;
+  background-color: var(--sweh-bg-primary);
+  color: var(--sweh-text-primary);
+}
+
+/* Text styling */
+body.sweh-dark-mode h1,
+body.sweh-dark-mode h2,
+body.sweh-dark-mode h3,
+body.sweh-dark-mode h4,
+body.sweh-dark-mode h5,
+body.sweh-dark-mode h6,
+body.sweh-dark-mode .h1,
+body.sweh-dark-mode .h2,
+body.sweh-dark-mode .h3,
+body.sweh-dark-mode .h4,
+body.sweh-dark-mode .h5,
+body.sweh-dark-mode .h6 {
+  color: var(--sweh-text-primary) !important;
+}
+
+body.sweh-dark-mode p {
+  color: var(--sweh-text-primary) !important;
+}
+
+/* Generic divs and containers */
+body.sweh-dark-mode div {
+  color: var(--sweh-text-primary) !important;
+}
+
+body.sweh-dark-mode html,
+body.sweh-dark-mode body {
+  background-color: var(--sweh-bg-primary) !important;
+  color: var(--sweh-text-primary) !important;
+}
+
+/* Links */
+body.sweh-dark-mode a {
+  color: var(--sweh-accent-secondary) !important;
+  text-decoration: none;
+}
+
+body.sweh-dark-mode a:hover {
+  color: var(--sweh-accent-primary) !important;
+  text-decoration: underline;
+}
+
+/* Tables */
+body.sweh-dark-mode table {
+  background-color: var(--sweh-bg-primary) !important;
+  border-collapse: collapse;
+}
+
+body.sweh-dark-mode thead {
+  background-color: var(--sweh-bg-secondary) !important;
+  border-bottom: 1px solid var(--sweh-border) !important;
+}
+
+body.sweh-dark-mode th {
+  background-color: var(--sweh-bg-secondary) !important;
+  color: var(--sweh-text-primary) !important;
+  border-color: var(--sweh-border) !important;
+}
+
+body.sweh-dark-mode tbody tr {
+  background-color: var(--sweh-bg-primary) !important;
+  border-bottom: 1px solid var(--sweh-border-light) !important;
+}
+
+body.sweh-dark-mode tbody tr:nth-child(even) {
+  background-color: var(--sweh-bg-secondary) !important;
+}
+
+body.sweh-dark-mode td {
+  color: var(--sweh-text-primary) !important;
+  border-color: var(--sweh-border-light) !important;
+}
+
+/* SHL.se player/team specific */
+body.sweh-dark-mode .player-name,
+body.sweh-dark-mode .team-name,
+body.sweh-dark-mode .stat,
+body.sweh-dark-mode .rank,
+body.sweh-dark-mode .rank-one {
+  color: var(--sweh-text-primary) !important;
+}
+
+body.sweh-dark-mode .team-name:hover {
+  color: var(--sweh-accent-primary) !important;
+}
+
+body.sweh-dark-mode .rank-one {
+  color: var(--sweh-accent-secondary) !important;
+}
+
+/* Input fields */
+body.sweh-dark-mode input,
+body.sweh-dark-mode select,
+body.sweh-dark-mode textarea {
+  background-color: var(--sweh-bg-secondary) !important;
+  color: var(--sweh-text-primary) !important;
+  border: 1px solid var(--sweh-border) !important;
+}
+
+body.sweh-dark-mode input:focus,
+body.sweh-dark-mode select:focus,
+body.sweh-dark-mode textarea:focus {
+  border-color: var(--sweh-accent-primary) !important;
+  outline: none;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--sweh-bg-secondary);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--sweh-text-tertiary);
+  border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--sweh-text-secondary);
+}

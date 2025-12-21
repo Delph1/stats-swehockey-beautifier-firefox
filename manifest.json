@@ -1,15 +1,15 @@
 {
   "manifest_version": 3,
-  "name": "Stats SweHockey Beautifier",
+  "name": "Hockey Stats Beautifier",
   "version": "1.0.0",
-  "description": "Modern redesign of stats.swehockey.se with dark mode, sortable tables, and favorite leagues",
+  "description": "Sortable tables for stats.swehockey.se",
   "permissions": [
-    "storage",
     "activeTab",
-    "scripting"
+    "storage"
   ],
   "host_permissions": [
-    "https://stats.swehockey.se/*"
+    "https://stats.swehockey.se/*",
+    "https://www.shl.se/*"
   ],
   "content_scripts": [
     {
@@ -18,21 +18,15 @@
       "run_at": "document_idle"
     },
     {
-      "matches": ["https://stats.swehockey.se/*"],
-      "js": ["theme-loader.js"],
-      "run_at": "document_start"
+      "matches": ["https://www.shl.se/*"],
+      "js": ["content-script.js"],
+      "run_at": "document_idle"
     }
   ],
   "action": {
     "default_popup": "popup/popup.html",
-    "default_title": "Stats SweHockey Beautifier"
+    "default_title": "Hockey Stats Beautifier"
   },
-  "web_accessible_resources": [
-    {
-      "resources": ["styles/injected.css", "styles/light-theme.css", "styles/dark-theme.css"],
-      "matches": ["https://stats.swehockey.se/*"]
-    }
-  ],
   "icons": {
     "16": "icons/icon-16.svg",
     "48": "icons/icon-48.svg",

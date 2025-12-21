@@ -6,7 +6,7 @@ export interface League {
   id: string;
   name: string;
   url: string;
-  category: 'men' | 'women' | 'university' | 'cup' | 'tournament' | 'international' | 'regional';
+  category: 'men' | 'women' | 'university' | 'cup' | 'tournament' | 'international' | 'syd' | 'väst' | 'öst' | 'norr';
   tier: number;
   addedAt: number;
 }
@@ -20,6 +20,23 @@ const MAX_FAVORITES = 15;
 const STORAGE_KEYS = {
   FAVORITES: 'favorites',
   THEME: 'theme-preference',
+  SETTINGS: 'beautifier-settings',
+};
+
+/**
+ * Settings interface
+ */
+export interface BeautifierSettings {
+  enableSwehockey: boolean;
+  enableShl: boolean;
+}
+
+/**
+ * Default settings
+ */
+const DEFAULT_SETTINGS: BeautifierSettings = {
+  enableSwehockey: true,
+  enableShl: true,
 };
 
 /**
@@ -129,4 +146,25 @@ export async function setThemePreference(
  */
 export async function clearAllData(): Promise<void> {
   await browser.storage.local.clear();
+}
+
+/**
+ * Get beautifier settings
+ */
+export async function getBeautifierSettings(): Promise<BeautifierSettings> {
+  const result = await browser.storage.local.get(STORAGE_KEYS.SETTINGS);
+  return result[STORAGE_KEYS.SETTINGS] || DEFAULT_SETTINGS;
+}
+
+/**
+ * Update beautifier settings
+ */
+export async function updateBeautifierSettings(
+  settings: Partial<BeautifierSettings>
+): Promise<void> {
+  const current = await getBeautifierSettings();
+  const updated = { ...current, ...settings };
+  await browser.storage.local.set({
+    [STORAGE_KEYS.SETTINGS]: updated,
+  });
 }

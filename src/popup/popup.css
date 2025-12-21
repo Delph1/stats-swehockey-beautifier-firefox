@@ -18,16 +18,6 @@
   --color-success: #28a745;
 }
 
-body.dark-mode {
-  --color-bg-primary: #1e1e1e;
-  --color-bg-secondary: #2d2d2d;
-  --color-text-primary: #e8e8e8;
-  --color-text-secondary: #b0b0b0;
-  --color-accent: #4da6ff;
-  --color-accent-hover: #66b3ff;
-  --color-border: #404040;
-}
-
 body {
   width: 350px;
   font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto',
@@ -67,37 +57,110 @@ body {
   margin: 0;
 }
 
-/* Theme Toggle */
-.theme-toggle {
-  padding: 12px 16px;
-  background-color: var(--color-bg-secondary);
-  border-bottom: 1px solid var(--color-border);
+/* Tabs */
+.tabs {
+  display: flex;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.tab-btn {
+  flex: 1;
+  padding: 8px 12px;
+  background-color: transparent;
+  border: 1px solid var(--color-border);
+  border-bottom: none;
+  color: var(--color-text-secondary);
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: 500;
+  border-radius: 4px 4px 0 0;
+  transition: all 0.2s;
+}
+
+.tab-btn:hover {
+  background-color: var(--color-bg-primary);
+}
+
+.tab-btn.active {
+  background-color: var(--color-bg-primary);
+  color: var(--color-accent);
+  border-bottom: 2px solid var(--color-accent);
+}
+
+/* Tab Content */
+.tab-content {
+  display: none;
+  flex: 1;
+  overflow-y: auto;
+}
+
+.tab-content.active {
+  display: flex;
+  flex-direction: column;
+}
+
+/* Settings Container */
+.settings-container {
+  padding: 16px;
+}
+
+.settings-container h3 {
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+.setting-item {
+  margin-bottom: 12px;
+}
+
+.setting-label {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  cursor: pointer;
+  user-select: none;
+  padding: 8px 0;
+}
+
+.setting-label span {
+  font-size: 13px;
+  color: var(--color-text-primary);
+}
+
+/* Toggle Button */
+.toggle-btn {
+  position: relative;
+  width: 44px;
+  height: 24px;
+  background-color: #ccc;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+  padding: 0;
   flex-shrink: 0;
 }
 
-.theme-btn {
-  width: 100%;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 8px;
-  padding: 8px 12px;
+.toggle-btn::after {
+  content: '';
+  position: absolute;
+  width: 20px;
+  height: 20px;
+  background-color: white;
+  border-radius: 50%;
+  top: 2px;
+  left: 2px;
+  transition: left 0.3s;
+}
+
+.toggle-btn.active {
   background-color: var(--color-accent);
-  color: white;
-  border: none;
-  border-radius: 6px;
-  cursor: pointer;
-  font-size: 13px;
-  font-weight: 500;
-  transition: background-color 0.2s ease;
 }
 
-.theme-btn:hover {
-  background-color: var(--color-accent-hover);
-}
-
-.theme-icon {
-  font-size: 16px;
+.toggle-btn.active::after {
+  left: 22px;
 }
 
 /* Favorites Container */
@@ -145,10 +208,6 @@ body {
 
 .favorite-item:hover {
   background-color: #f0f0f0;
-}
-
-body.dark-mode .favorite-item:hover {
-  background-color: #3a3a3a;
 }
 
 .favorite-link {

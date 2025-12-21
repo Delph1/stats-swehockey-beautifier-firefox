@@ -8,60 +8,78 @@
   </head>
   <body>
     <div class="popup-container">
-      <!-- Header -->
+      <!-- Header with tabs -->
       <div class="popup-header">
-        <h1>Stats.SweHockey Beautifier</h1>
-        <p class="subtitle">Favoritligor</p>
+        <h1>Hockey Stats Beautifier</h1>
+        <div class="tabs">
+          <button class="tab-btn active" data-tab="favorites">Favoritligor</button>
+          <button class="tab-btn" data-tab="settings">Inställningar</button>
+        </div>
       </div>
 
-      <!-- Theme Toggle -->
-      <div class="theme-toggle">
-        <button id="theme-toggle-btn" class="theme-btn">
-          <span class="theme-icon">☀️</span>
-          <span class="theme-text">Light Mode</span>
-        </button>
+      <!-- Favorites Tab -->
+      <div id="favorites-tab" class="tab-content active">
+        <div class="favorites-container">
+          <div id="favorites-list" class="favorites-list"></div>
+        </div>
+
+        <!-- Quick Actions -->
+        <div class="quick-actions">
+          <button id="manage-leagues-btn" class="manage-btn">
+            + Hantera Favoritligor
+          </button>
+        </div>
       </div>
 
-      <!-- Favorites List -->
-      <div class="favorites-container">
-        <div id="favorites-list" class="favorites-list"></div>
-      </div>
-
-      <!-- Quick Actions -->
-      <div class="quick-actions">
-        <button id="manage-leagues-btn" class="manage-btn">
-          + Hantera Favoritligor
-        </button>
-      </div>
-
-      <!-- League Selection Modal -->
-      <div id="leagues-modal" class="modal hidden">
-        <div class="modal-content">
-          <div class="modal-header">
-            <h2>Välj Favorit-serier</h2>
-            <button class="modal-close">&times;</button>
+      <!-- Settings Tab -->
+      <div id="settings-tab" class="tab-content">
+        <div class="settings-container">
+          <h3>Webbplatsinställningar</h3>
+          
+          <div class="setting-item">
+            <label class="setting-label">
+              <span>Aktivera för stats.swehockey.se</span>
+              <button type="button" id="enable-swehockey" class="toggle-btn"></button>
+            </label>
           </div>
 
-          <div class="modal-search">
-            <input
-              type="text"
-              id="league-search"
-              placeholder="Sök serier..."
-              class="search-input"
-            />
-          </div>
-
-          <div class="league-list" id="league-list"></div>
-
-          <div class="modal-footer">
-            <button id="modal-done-btn" class="modal-done-btn">Done</button>
+          <div class="setting-item">
+            <label class="setting-label">
+              <span>Aktivera för shl.se</span>
+              <button type="button" id="enable-shl" class="toggle-btn"></button>
+            </label>
           </div>
         </div>
       </div>
 
       <!-- Footer -->
       <div class="popup-footer">
-        <small>Stats SweHockey Beautifier v1.0</small>
+        <small>Hockey Stats Beautifier v1.0</small>
+      </div>
+    </div>
+
+    <!-- League Selection Modal (outside popup-container) -->
+    <div id="leagues-modal" class="modal hidden">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h2>Välj Favorit-serier</h2>
+          <button class="modal-close">&times;</button>
+        </div>
+
+        <div class="modal-search">
+          <input
+            type="text"
+            id="league-search"
+            placeholder="Sök serier..."
+            class="search-input"
+          />
+        </div>
+
+        <div class="league-list" id="league-list"></div>
+
+        <div class="modal-footer">
+          <button id="modal-done-btn" class="modal-done-btn">Done</button>
+        </div>
       </div>
     </div>
 

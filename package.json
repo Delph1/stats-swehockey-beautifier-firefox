@@ -1,5 +1,5 @@
 {
-  "name": "stats-swehockey-beautifier-firefox",
+  "name": "hockey-stats-beautifier-firefox",
   "version": "1.0.0",
   "description": "Firefox extension for modernizing stats.swehockey.se",
   "scripts": {

@@ -1,14 +1,14 @@
 /* Dark theme overrides */
 body.sweh-dark-mode {
-  --sweh-bg-primary: #1e1e1e;
-  --sweh-bg-secondary: #2d2d2d;
-  --sweh-bg-tertiary: #3a3a3a;
+  --sweh-bg-primary: #252525;
+  --sweh-bg-secondary: #323232;
+  --sweh-bg-tertiary: #404040;
   --sweh-text-primary: #e8e8e8;
   --sweh-text-secondary: #b0b0b0;
   --sweh-text-tertiary: #888888;
   --sweh-accent-primary: #4da6ff;
   --sweh-accent-secondary: #66b3ff;
-  --sweh-border: #404040;
+  --sweh-border: #3d3d3d;
   --sweh-border-light: #2d2d2d;
   --sweh-shadow: rgba(0, 0, 0, 0.3);
   --sweh-shadow-sm: rgba(0, 0, 0, 0.2);
@@ -45,6 +45,15 @@ body.sweh-dark-mode b {
 /* Generic divs and text containers */
 body.sweh-dark-mode div {
   color: var(--sweh-text-primary) !important;
+  background-color: transparent !important;
+}
+
+body.sweh-dark-mode li {
+  background-color: transparent !important;
+}
+
+body.sweh-dark-mode ul {
+  background-color: transparent !important;
 }
 
 body.sweh-dark-mode p {
@@ -56,16 +65,21 @@ body.sweh-dark-mode #wrapper,
 body.sweh-dark-mode .container,
 body.sweh-dark-mode .container-fluid,
 body.sweh-dark-mode #content {
-  background-color: var(--sweh-bg-primary);
-  color: var(--sweh-text-primary);
+  background-color: var(--sweh-bg-primary) !important;
+  color: var(--sweh-text-primary) !important;
+}
+
+body.sweh-dark-mode html,
+body.sweh-dark-mode body {
+  background-color: var(--sweh-bg-primary) !important;
 }
 
 /* Navigation */
 body.sweh-dark-mode nav.navbar,
 body.sweh-dark-mode .navbar-bg {
   background-color: var(--sweh-bg-secondary) !important;
-  color: var(--sweh-text-primary);
-  border-bottom: 1px solid var(--sweh-border);
+  color: var(--sweh-text-primary) !important;
+  border-bottom: 1px solid var(--sweh-border) !important;
 }
 
 body.sweh-dark-mode nav a,
@@ -83,6 +97,25 @@ body.sweh-dark-mode .nav-link {
 }
 
 body.sweh-dark-mode .nav-link:hover {
+  color: var(--sweh-accent-primary) !important;
+}
+
+/* Navbar brand styling */
+body.sweh-dark-mode .navbar-brand {
+  background-color: var(--sweh-bg-secondary) !important;
+  color: var(--sweh-text-primary) !important;
+}
+
+body.sweh-dark-mode .navbar-brand h2,
+body.sweh-dark-mode .navbar-brand p {
+  color: var(--sweh-text-primary) !important;
+}
+
+body.sweh-dark-mode .navbar-brand a {
+  color: var(--sweh-accent-secondary) !important;
+}
+
+body.sweh-dark-mode .navbar-brand a:hover {
   color: var(--sweh-accent-primary) !important;
 }
 
@@ -341,6 +374,10 @@ body.sweh-dark-mode .tdTitle {
   border-color: var(--sweh-border) !important;
 }
 
+body.sweh-dark-mode .tdTitle h2 {
+  background-color: transparent !important;
+}
+
 body.sweh-dark-mode .tblBorderNoPad,
 body.sweh-dark-mode .tblContent {
   background-color: var(--sweh-bg-primary) !important;
@@ -418,6 +455,7 @@ body.sweh-dark-mode h4,
 body.sweh-dark-mode h5,
 body.sweh-dark-mode h6 {
   color: var(--sweh-text-primary);
+  background-color: transparent !important;
 }
 
 /* Input fields in dark mode */
@@ -478,8 +516,8 @@ body.sweh-dark-mode .well {
 
 /* Dropdown menus */
 body.sweh-dark-mode .dropdown-menu {
-  background-color: var(--sweh-bg-secondary);
-  border-color: var(--sweh-border);
+  background-color: var(--sweh-bg-secondary) !important;
+  border-color: var(--sweh-border) !important;
 }
 
 body.sweh-dark-mode .dropdown-menu a,
@@ -538,6 +576,7 @@ body.sweh-dark-mode .dropdown-divider {
 .dropdown-menu li {
   padding: 0;
   margin: 0;
+  background-color: transparent !important;
 }
 
 .dropdown-menu a {
@@ -723,4 +762,66 @@ body.sweh-dark-mode button,
 body.sweh-dark-mode input,
 body.sweh-dark-mode select {
   border-radius: 6px;
+}
+
+/* SHL.se specific styling */
+/* Injected topone row should match other table rows */
+.injected-topone-row {
+  display: table-row;
+}
+
+/* General SHL table styling for consistency */
+body.sweh-dark-mode .stats-table,
+body.sweh-dark-mode .player-stats,
+body.sweh-dark-mode .team-stats,
+body.sweh-dark-mode .lag-statistik {
+  background-color: var(--sweh-bg-primary) !important;
+  color: var(--sweh-text-primary) !important;
+}
+
+body.sweh-dark-mode .stats-table thead,
+body.sweh-dark-mode .player-stats thead,
+body.sweh-dark-mode .team-stats thead,
+body.sweh-dark-mode .lag-statistik thead {
+  background-color: var(--sweh-bg-secondary) !important;
+  border-color: var(--sweh-border) !important;
+}
+
+body.sweh-dark-mode .stats-table th,
+body.sweh-dark-mode .player-stats th,
+body.sweh-dark-mode .team-stats th,
+body.sweh-dark-mode .lag-statistik th {
+  color: var(--sweh-text-primary) !important;
+  background-color: var(--sweh-bg-secondary) !important;
+  border-color: var(--sweh-border) !important;
+}
+
+body.sweh-dark-mode .stats-table tbody tr,
+body.sweh-dark-mode .player-stats tbody tr,
+body.sweh-dark-mode .team-stats tbody tr,
+body.sweh-dark-mode .lag-statistik tbody tr {
+  background-color: var(--sweh-bg-primary) !important;
+  border-color: var(--sweh-border-light) !important;
+}
+
+body.sweh-dark-mode .stats-table tbody tr:nth-child(even),
+body.sweh-dark-mode .player-stats tbody tr:nth-child(even),
+body.sweh-dark-mode .team-stats tbody tr:nth-child(even),
+body.sweh-dark-mode .lag-statistik tbody tr:nth-child(even) {
+  background-color: var(--sweh-bg-secondary) !important;
+}
+
+body.sweh-dark-mode .stats-table tbody tr:hover,
+body.sweh-dark-mode .player-stats tbody tr:hover,
+body.sweh-dark-mode .team-stats tbody tr:hover,
+body.sweh-dark-mode .lag-statistik tbody tr:hover {
+  background-color: var(--sweh-bg-tertiary) !important;
+}
+
+body.sweh-dark-mode .stats-table td,
+body.sweh-dark-mode .player-stats td,
+body.sweh-dark-mode .team-stats td,
+body.sweh-dark-mode .lag-statistik td {
+  color: var(--sweh-text-primary) !important;
+  border-color: var(--sweh-border-light) !important;
 }

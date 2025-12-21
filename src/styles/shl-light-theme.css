@@ -1,0 +1,44 @@
+/* Light theme - no custom styling, show original site design */
+
+/* Only style text in tables, not backgrounds */
+body:not(.sweh-dark-mode) table {
+  border-collapse: collapse;
+}
+
+body:not(.sweh-dark-mode) th {
+  color: var(--sweh-text-primary) !important;
+  font-weight: 600;
+}
+
+body:not(.sweh-dark-mode) td {
+  color: var(--sweh-text-primary) !important;
+}
+
+/* SHL.se player name specific styling */
+body:not(.sweh-dark-mode) .player-name {
+  color: var(--sweh-text-primary) !important;
+}
+
+/* SHL.se team name styling */
+body:not(.sweh-dark-mode) .team-name {
+  color: var(--sweh-accent-secondary) !important;
+}
+
+body:not(.sweh-dark-mode) .team-name:hover {
+  color: var(--sweh-accent-primary) !important;
+}
+
+/* SHL.se stat values */
+body:not(.sweh-dark-mode) .stat {
+  color: var(--sweh-text-primary) !important;
+}
+
+body:not(.sweh-dark-mode) .rank-one {
+  color: var(--sweh-accent-primary) !important;
+}
+
+/* Ensure .bg-white stays white in light mode */
+body:not(.sweh-dark-mode) .bg-white {
+  background-color: #ffffff !important;
+  color: var(--sweh-text-primary) !important;
+}
